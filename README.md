@@ -1,5 +1,9 @@
 Stratus Red Team: S3 Ransomware through Client-Side Encryption
 
+**Authorized use only.** This lab is for learning and testing in AWS accounts you own or have written permission to test. It can expose or destroy data. Do not run it against any other system.
+
+Attribution: this write-up is based on a lab from Cybr and uses Stratus Red Team.
+
 This repository demonstrates how to simulate a ransomware attack on an AWS S3 bucket using Stratus Red Team, an automated red teaming tool. The attack encrypts all objects stored in an S3 bucket using client-side encryption and then uploads a ransom note. This scenario mimics a real-world ransomware threat targeting cloud storage, helping organizations test their detection and response capabilities in a controlled environment.
 
 Table of Contents
